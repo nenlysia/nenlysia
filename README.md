@@ -1,12 +1,9 @@
-- 👋 Hi, I’m @nenlysia
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### Hi, I'm nenly 👋
 
-<!---
-nenlysia/nenlysia is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Independent builder running AI agents in production — multi-device automation, agent tooling, and Web3 research workflows.
+
+🔭 What I'm building
+- [phone-agent](https://github.com/nenlysia/phone-agent) — Android phones driven by AI agents: Termux runtime, UI-tree + tap-by-text control, watchdog self-recovery
+- [read-x](https://github.com/nenlysia/read-x) — fast X/Twitter single-post reader for research pipelines (no login, no API key)
+
+📫 X: [@7iii781](https://x.com/7iii781)
